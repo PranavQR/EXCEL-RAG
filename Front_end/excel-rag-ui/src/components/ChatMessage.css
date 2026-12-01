@@ -1,0 +1,26 @@
+
+.message-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.message-actions button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #e8ebef;
+  border-radius: 7px;
+  background: #ffffff;
+  color: #87919e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.message-actions button:hover {
+  background: #fff4e4;
+  color: #d98200;
+  border-color: #ff9900;
+}

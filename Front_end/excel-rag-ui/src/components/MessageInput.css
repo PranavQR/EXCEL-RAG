@@ -1,0 +1,85 @@
+
+.message-input-wrapper {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 15px 28px 20px;
+}
+
+.message-input-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #e1e5eb;
+  border-radius: 15px;
+  padding: 12px 13px 12px 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.035);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.message-input-container:focus-within {
+  border-color: #ff9900;
+  box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.1);
+}
+
+.message-input-container textarea {
+  flex: 1;
+  min-width: 0;
+  max-height: 130px;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #26313e;
+  font-size: 13px;
+  line-height: 1.7;
+  padding: 5px 0;
+}
+
+.message-input-container textarea::placeholder {
+  color: #a0a8b3;
+}
+
+.send-button {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border: none;
+  border-radius: 11px;
+  background: #ff9900;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.send-button:hover:not(:disabled) {
+  background: #e88b00;
+}
+
+.send-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.input-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 10px;
+  color: #9aa2ad;
+}
+
+.input-footer svg {
+  color: #e99a26;
+}
+
+@media (max-width: 700px) {
+  .message-input-wrapper {
+    padding: 12px 14px 16px;
+  }
+}

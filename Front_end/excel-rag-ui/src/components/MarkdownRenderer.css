@@ -1,0 +1,136 @@
+
+.markdown-content {
+  width: 100%;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #485463;
+  overflow-wrap: anywhere;
+}
+
+.markdown-content p {
+  margin-bottom: 12px;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3 {
+  color: #26313e;
+  margin: 20px 0 12px;
+  line-height: 1.4;
+}
+
+.markdown-content h1 {
+  font-size: 21px;
+}
+
+.markdown-content h2 {
+  font-size: 18px;
+}
+
+.markdown-content h3 {
+  font-size: 15px;
+}
+
+.markdown-content strong {
+  color: #253142;
+  font-weight: 700;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+  padding-left: 22px;
+  margin: 10px 0 15px;
+}
+
+.markdown-content li {
+  margin-bottom: 6px;
+}
+
+.markdown-content a {
+  color: #d98200;
+  text-decoration: none;
+}
+
+.markdown-content a:hover {
+  text-decoration: underline;
+}
+
+/* Product tables */
+
+.markdown-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin: 18px 0;
+  border: 1px solid #e8ebef;
+  border-radius: 11px;
+  background: #ffffff;
+}
+
+.markdown-content table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+
+.markdown-content thead {
+  background: #fff4e4;
+}
+
+.markdown-content th {
+  color: #9b610b;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.markdown-content th,
+.markdown-content td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.markdown-content tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.markdown-content tbody tr:hover {
+  background: #fffbf5;
+}
+
+.markdown-content td {
+  color: #4b5665;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid #ff9900;
+  padding: 10px 15px;
+  margin: 15px 0;
+  background: #fff8ed;
+  color: #687385;
+  border-radius: 0 8px 8px 0;
+}
+
+.markdown-content code {
+  background: #f0f2f5;
+  color: #c16e00;
+  padding: 2px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.markdown-content pre {
+  background: #17202a;
+  color: #ffffff;
+  padding: 16px;
+  border-radius: 9px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.markdown-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
