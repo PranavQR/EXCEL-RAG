@@ -1,0 +1,28 @@
+
+services:
+
+  # FastAPI RAG Backend
+  backend:
+    image: excel-rag-front_back-end
+    container_name: excel-rag-backend
+
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    ports:
+      - "8000:8000"
+
+  # React Frontend with Nginx
+  frontend:
+    image: excel-rag-frontend
+    container_name: excel-rag-frontend
+
+    restart: unless-stopped
+
+    ports:
+      - "3000:80"
+
+    depends_on:
+      - backend
