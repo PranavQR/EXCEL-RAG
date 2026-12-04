@@ -8,7 +8,7 @@ COLLECTION_NAME = "amazon_products"
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
-TOP_K = 5
+TOP_K = 10
 
 
 def semantic_search():

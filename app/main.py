@@ -79,7 +79,7 @@ def chat(request: ChatRequest, http_request: Request):
             question=request.question,
             model=embed_model,
             qdrant=qdrant_client,
-            top_k=5,
+            top_k=10,
         )
 
         # Generate answer using Groq

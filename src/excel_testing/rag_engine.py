@@ -34,7 +34,7 @@ def retrieve_products(
     question: str,
     model: SentenceTransformer,
     qdrant: QdrantClient,
-    top_k: int = 5,
+    top_k: int = 10,
 ) -> list[dict]:
     query_vector = model.encode(
         question,
